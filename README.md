@@ -10,6 +10,14 @@ Combos are AND'd. If you want something narrower. For example, if you choose in 
 
 So, in clone hero you can make various different setlist. So, for example you can in clone hero make a setlist say with all of your favorite songs that you have. Then BackStage Pass (the mod) will scan all your setlist, and they will show up in the setlist tab. So, when you choose a setlist the song pool will only consist of the songs in that setlist. So, you can have a tour with the song pool filled with all your favorite songs. The setlist can also be OR'd with the other tabs. So, you can have a setlist with all your fav songs selected and if you wanted to add some songs from the official stage tour songs you can.
 
+**Telling BackStage Pass where your setlists are:** you need to add your Clone Hero setlist folder to the .ini file. Open `UserData\StageTourTourFilter.ini` (it's in your STAGE TOUR folder), add a line like the one below, save it, and restart the game. You can add one line for each folder that has .setlist files.
+
+```
+SetlistFolder=C:\Users\YourName\Documents\Clone Hero\Setlists
+```
+
+BackStage Pass also checks `UserData\Setlists` and the default Clone Hero setlists folder (`Documents\Clone Hero\Setlists`) on its own. If you've changed your Clone Hero setlist location, or your setlists are anywhere else, they won't show up in the Setlists tab until you add the folder this way. If you don't see the .ini file yet, run the game once and change any option in the panel so it gets created.
+
 ## The Official Setlist
 
 Speaking of the official setlist. In pic 2 you can see it says Tenacious D (custom) and Tenacious D (Stage Tour Official). BackStage Pass has a filter setting built in to identify what's a custom song and what's an official song. So, if like me you have Tenacious D custom songs BackStage Pass will filter your songs, so you easily find and know which artist is the official song and what's a custom. So, if you want this specific Tenacious D or Metallica song in the song pool. Instead of selecting Metallica and getting the official Metallica song and absolutely every Metallica custom song you have added. You can easily find and add that specific stage tour song.
