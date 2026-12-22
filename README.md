@@ -56,7 +56,7 @@ So, if you're using this and you're in the middle of a tour. And for whatever re
 
 - Stage Tour on Steam (tested on Build ID 27382270)
 - MelonLoader 0.7.3 installed for Stage Tour
-- Optional, for custom songs: a custom songs mod for Stage Tour, such as swiift's Stage Tour Custom Songs BackStage Pass reads the songs that mod scans. The filters, loadouts and the 95 official songs work without it, but you won't have custom artists, genres or setlists to filter.
+- Optional, for custom songs: a custom songs mod for Stage Tour, such as [swiift's Stage Tour Custom Songs](https://github.com/swiiftex/StageTourCustomSongs). BackStage Pass reads the songs that mod scans. The filters, loadouts and the 95 official songs work without it, but you won't have as many filters as you would if you have custom songs.
 
 ### Install
 
