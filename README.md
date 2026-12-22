@@ -111,7 +111,7 @@ Stage Tour's Tour mode is a great base for this, but it offers songs from everyt
 
 ## Feedback wanted
 
-I've tested BackStage Pass extensively on my own setup, but I want to make sure it works well for everyone before I fully release it. If you like what you see and want to try it, I'd love your feedback. Leave a comment or send me a DM and I'll send you the mod. If you do end up using BackStage Pass whether it's a bug, a suggestion, or just "this worked great for me." Any feedback is welcomed!!
+I've tested BackStage Pass extensively on my own setup, but I want to make sure it works well for everyone before I fully release it. If you like what you see and want to try it, I'd love your feedback. You can download the mod from the Releases page. If you do end up using BackStage Pass, whether it's a bug, a suggestion, or just "this worked great for me," please open an Issue (click the Issues tab at the top of this page, then New issue). Any feedback is welcomed!!
 
 ## Made something with BackStage Pass?
 
