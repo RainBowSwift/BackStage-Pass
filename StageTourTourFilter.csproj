@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>StageTourTourFilter</AssemblyName>
+    <RootNamespace>StageTourTourFilter</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- Change this if your game is somewhere else (keep the trailing backslash) -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\STAGE TOUR\</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MelonLoader"><HintPath>$(GameDir)MelonLoader\net6\MelonLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(GameDir)MelonLoader\net6\Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Common"><HintPath>$(GameDir)MelonLoader\net6\Il2CppInterop.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)MelonLoader\Il2CppAssemblies\UnityEngine*.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)MelonLoader\Il2CppAssemblies\Il2CppSystem*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
