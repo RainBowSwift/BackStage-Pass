@@ -70,7 +70,6 @@ So, if you're using this and you're in the middle of a tour. And for whatever re
 ### Good to know
 
 - With a big custom library, the first launch and later launches can take a few minutes while the songs are scanned. It's still working, so wait for it to finish.
-- Back up your Tour save before your first run. It's in %USERPROFILE%\AppData\LocalLow\RedOctane Games\Stage Tour.
 - To uninstall, delete StageTourTourFilter.dll from the Mods folder.
 - Your saved settings and loadouts live in the UserData folder, in files starting with StageTourTourFilter.
 
