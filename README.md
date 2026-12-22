@@ -63,7 +63,7 @@ So, if you're using this and you're in the middle of a tour. And for whatever re
 1. Close the game.
 2. Install MelonLoader 0.7.3 on Stage Tour if you haven't. Launch the game once so it creates the Mods and UserData folders.
 3. (Optional) Install your custom songs mod and set your song folders in its .ini file.
-4. Download BackStage Pass [link] and put StageTourTourFilter.dll in STAGE TOUR\Mods.
+4. Go to the [Releases page](https://github.com/RainBowSwift/BackStage-Pass/releases) and download the latest BackStage Pass zip. Extract it, then put StageTourTourFilter.dll in STAGE TOUR\Mods.
 5. Launch the game and go to the Tour main menu. Press F9 to open the panel. It only appears there, not in the lounge or the pause menu.
 6. Pick your filters, hit Apply filters, and start your Tour.
 
