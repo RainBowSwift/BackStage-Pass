@@ -116,5 +116,3 @@ I've tested BackStage Pass extensively on my own setup, but I want to make sure 
 ## Made something with BackStage Pass?
 
 You're free to use and build on this mod under the MIT license. If you add to it or make it better, I'd love to hear about it. Please open an Issue or send me a message, or send your improvements as a pull request. Please keep the copyright notice and give credit.
-
-**TL;DR:** It's a MelonLoader mod that adds a settings panel to Stage Tour's Tour menu. You choose which songs the Tour is allowed to offer you, by artist, genre, year, decade, source, instrument part, difficulty, or an entire Clone Hero setlist. Then you play the Tour as normal, but only from that pool. You can save your setups as loadouts and swap between them.
